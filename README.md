@@ -7,3 +7,4 @@
 - API Testing: Validating REST APIs, response structures, status codes, error handling, and data integrity using Postman.
 - Mobile Testing: Functional, usability, compatibility, and regression testing across real devices, simulators, and emulators.
 - Performance Testing: Evaluating application performance, response times, and system behaviour using Grafana k6 and JMeter.
+
